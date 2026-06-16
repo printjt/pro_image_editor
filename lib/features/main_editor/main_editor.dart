@@ -3118,7 +3118,7 @@ class ProImageEditorState extends State<ProImageEditor>
                               transitionBuilder: (child, animation) {
                                 return SizeTransition(
                                   sizeFactor: animation,
-                                  alignment: Alignment.topCenter,
+                                  axisAlignment: -1.0,
                                   child: child,
                                 );
                               },
